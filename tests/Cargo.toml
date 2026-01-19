@@ -1,0 +1,39 @@
+[package]
+name = "defuse-tests"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+defuse = { workspace = true, features = ["contract", "sandbox"] }
+defuse-escrow-swap = { workspace = true, features = ["auth_call"] }
+defuse-near-utils = { workspace = true }
+defuse-poa-factory = { workspace = true, features = ["contract", "sandbox"] }
+defuse-serde-utils = { workspace = true }
+defuse-randomness.workspace = true
+defuse-test-utils.workspace = true
+defuse-sandbox.workspace = true
+
+futures = "0.3"
+anyhow.workspace = true
+arbitrary.workspace = true
+bnum = { workspace = true, features = ["rand"] }
+chrono.workspace = true
+derive_more.workspace = true
+hex-literal.workspace = true
+hex.workspace = true
+impl-tools.workspace = true
+itertools.workspace = true
+multi-token-receiver-stub = { path = "contracts/multi-token-receiver-stub" }
+near-crypto.workspace = true
+near-sdk = { workspace = true, features = ["unit-testing"] }
+near-contract-standards.workspace = true
+rstest.workspace = true
+serde_json.workspace = true
+strum.workspace = true
+tokio = { workspace = true, features = ["macros"] }
+tlb-ton = { workspace = true, features = ["arbitrary"] }
